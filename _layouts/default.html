@@ -1,12 +1,26 @@
 <!DOCTYPE html>
-<html lang="fa">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">    
-    <title>{{page.title}} | {{site.name}}</title>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {% if page.url == '/404.html' or page.noindex %}
+    <meta name="robots" content="noindex, follow">
+    {% else %}
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    {% endif %}
     <meta name="theme-color" content="#aa00ff" />
     {% seo %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://mhkarami97.ir/#person",
+      "name": "Mohammad Hossein Karami",
+      "alternateName": ["mhkarami97", "محمد حسین کرمی"],
+      "url": "https://mhkarami97.ir"
+    }
+    </script>
     
     <link rel="shortcut icon" type="image/x-icon" href="{{site.baseurl}}/{{site.favicon}}">
     

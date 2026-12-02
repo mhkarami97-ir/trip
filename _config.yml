@@ -1,9 +1,10 @@
 # Site
 name: 'کلیپ سفرها'
-description: 'فیلم سفرنامه‌ها'
+description: 'کلیپ‌ها و ویدیوهای سفرنامه‌ها و طبیعت‌گردی در ایران و جهان'
+lang: fa
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/logo.png'
-baseurl: '/'
+baseurl: ''
 url: "https://trip.mhkarami97.ir"
 avatar: 'assets/images/my.jpg'
 #disqus: ''
